@@ -1,4 +1,4 @@
-# 🎬 LTX Desktop Unlocked: Release Notes
+# 🎬 LTX Desktop Unlocked : Release Notes
 
 **Version:** Unrestricted Edition  
 **Maintained by:** geethudinoyt  
