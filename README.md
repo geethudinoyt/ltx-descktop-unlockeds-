@@ -57,7 +57,7 @@ Information is power. The interface now features a dedicated **GPU Stats Display
 | **GPU Support** | RTX 3080+ only | **Laptop GPUs & older cards** |
 | **Accessibility** | Enthusiast-only | **Universal access** |
 | **Thermal Monitoring** | ❌ Not available | **✅ Real-time tracking** |
-| **Auto-shutdown Protection** | ❌ Not available | **✅ 95°C fail-safe** |
+| **Auto-shutdown Protection** | ❌ Not available | **✅ 95°C bestsafepc** |
 | **Grace Period Buffer** | ❌ Not available | **✅ 5-second buffer** |
 | **GPU Stats Dashboard** | ❌ Not available | **✅ Live VRAM & temp HUD** |
 | **Hardware Safety** | Manual monitoring | **✅ Intelligent protection** |
